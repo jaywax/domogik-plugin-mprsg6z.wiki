@@ -1,4 +1,5 @@
 *** Line
-|Parameter|Data_type|
-|---------|---------|
-|line_id|DT_Number(min=01,max=99)|
+|Parameter|Data_type|Example|Description|
+|---------|---------|-------|-----------|
+|line_id|DT_Number(min=01,max=99)|22|Unique identifier of the line|
+|line_dev|DT_String()|/dev/ttyUSB0|Device to use with Python Serial.serial method|
