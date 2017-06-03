@@ -1,4 +1,4 @@
-|Object|Parameters|
-|-----+----------|
-|Line|-line_id -
--|
+*** Line
+|Parameter|Data_type|
+|---------|---------|
+|line_id|DT_Number(min=01,max=99)|
