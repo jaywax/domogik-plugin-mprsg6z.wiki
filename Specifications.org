@@ -2,7 +2,7 @@ Plugin to control Monoprice Amp Multizone MPR-6ZHMAUT ([[https://www.monoprice.c
 
 * Material's characteristics
 - Amp with 6 channel and 6 output (6x6).
-- 3 amp can be plug together (1 master + 2 slaves) with special cable. Matrix became 6x18, with 6 channel from the master's amp.
+- Up to three master controllers can be connected together to provide a massive 6x18 matrix, with audio source and control information passed between master controllers using the included 18-pin ribbon cable.
 - Each amp can be controlled by 6 wall keypad in addition to rs232 control.
 
 * rs232 protocol
