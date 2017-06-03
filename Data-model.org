@@ -1,5 +1,6 @@
 *** Line
 |Parameter|Data_type|Example|Description|
 |---------|---------|-------|-----------|
-|line_id|DT_Number(min=01,max=99)|22|Unique identifier of the line|
-|line_dev|DT_String()|/dev/ttyUSB0|Device to use with Python Serial.serial method|
+|lid|DT_Number(min=01,max=99)|22|Unique identifier of the line|
+|ldev|DT_String()|/dev/ttyUSB0|Device to use with Python Serial.serial method|
+|lnumamp|DT_Number(min=01,max=03)|03|Number of amp supported by the line (|
