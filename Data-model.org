@@ -3,4 +3,10 @@
 |---------|---------|-------|-----------|
 |lid|DT_Number(min=01,max=99)|22|Unique identifier of the line|
 |ldev|DT_String()|/dev/ttyUSB0|Device to use with Python Serial.serial method|
-|lnumamp|DT_Number(min=01,max=03)|03|Number of amp supported by the line (|
+|lnumamp|DT_Number(min=01,max=03)|03|Number of amp supported by the line (3 max). Used at creation's time|
+
+*** Amp
+|Parameter|Data_type|Example|Description|
+|---------|---------|-------|-----------|
+|lid|DT_Number(min=01,max=99)|22|Unique identifier of the line|
+|aid|DT_Number(min=01,max=03)|03|Unique identifier of the amp|
