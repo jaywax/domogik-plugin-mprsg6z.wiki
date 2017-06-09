@@ -21,7 +21,7 @@ Plugin to control Monoprice Amp Multizone MPR-6ZHMAUT ([[https://www.monoprice.c
 |jj|LS|Keypad Connected Status|00 = No keyboard connected to the zone, 01 = Keyboard detected on the zone|
 
 
-* Most of the time, the zone must be up to set a parameter's value (eg:"PR" value of the zone to set parameter must be before turned to 01). The exception is of course the parameter "PR".
+/Most of the time, the zone must be up to set a parameter's value (eg:"PR" value of the zone to set parameter must be before turned to 01). The exception is of course the parameter "PR"./
 ** Commands
 |Type|Start Caracter|
 |----+--------------|
