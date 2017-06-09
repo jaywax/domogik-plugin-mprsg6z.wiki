@@ -18,7 +18,10 @@ Plugin to control Monoprice Amp Multizone MPR-6ZHMAUT ([[https://www.monoprice.c
 |gg|BS|Bass Control|00..14|
 |hh|BL|Balance Control|00..20|
 |ii|CH|Source Channel Control|01..06|
-|jj|LS|Keypad Connected Status|??| 
+|jj|LS|Keypad Connected Status|00 = No keyboard connected to the zone, 01 = Keyboard detected on the zone|
+
+
+* Most of the time, the zone must be up to set a parameter's value (eg:"PR" value of the zone to set parameter must be before turned to 01). The exception is of course the parameter "PR".
 ** Commands
 |Type|Start Caracter|
 |----+--------------|
@@ -83,6 +86,4 @@ Plugin to control Monoprice Amp Multizone MPR-6ZHMAUT ([[https://www.monoprice.c
 >x0[aa|bb|cc|dd|ee|ff|gg|hh|ii|jj]$$
 # Example : Set the Balance to 10 for all zones of amp1
 <10BL10
-
-* Most of the time, the zone must be up to set a param's value (eg:PR value of the zone to set param must be before turned to 01). The exception is of course the param "PR".
 #+END_EXAMPLE
