@@ -83,4 +83,6 @@ Plugin to control Monoprice Amp Multizone MPR-6ZHMAUT ([[https://www.monoprice.c
 >x0[aa|bb|cc|dd|ee|ff|gg|hh|ii|jj]$$
 # Example : Set the Balance to 10 for all zones of amp1
 <10BL10
+
+* Most of the time, the zone must be up to set a param's value (eg:PR value of the zone to set param must be before turned to 01). The exception is of course the param "PR".
 #+END_EXAMPLE
