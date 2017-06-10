@@ -1,12 +1,5 @@
-*** Line
-|Parameter|Data_type|Example|Description|
-|---------|---------|-------|-----------|
-|lid|DT_Number(min=01,max=99)|22|Unique identifier of the line|
-|ldev|DT_String()|/dev/ttyUSB0|Device to use with Python Serial.serial method|
-|lnumamp|DT_Number(min=1,max=3)|1|Number of amp supported by the line (3 max). Used at creation's time|
+Device = physical zone of a amp
+Device = virtual zone (group of physical zone on the same line).
+Minimum zones : 2
+Maximum zones : 18
 
-*** Amp
-|Parameter|Data_type|Example|Description|
-|---------|---------|-------|-----------|
-|lid|DT_Number(min=01,max=99)|22|Unique identifier of the line|
-|aid|DT_Number(min=01,max=03)|03|Unique identifier of the amp|
