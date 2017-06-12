@@ -1,3 +1,4 @@
+** Devices
 Device = physical zone of a amp
 Device = virtual zone (group of physical zone on the same line).
 Minimum zones : 2
