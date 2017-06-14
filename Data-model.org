@@ -1,3 +1,4 @@
+* Devices
 |Device|Description|
 |------+-----------|
 |p_zone|Physical zone of one amp|
