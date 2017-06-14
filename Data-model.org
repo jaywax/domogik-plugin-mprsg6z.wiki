@@ -1,1 +1,8 @@
-Domogik Device 
+|Device|Description|
+|------+-----------|
+|physical zone|Physical zone of an amp|
+|virtual zone|Group of several zone (can be on different amp) on the same rs232 line|
+
+
+
+ 
