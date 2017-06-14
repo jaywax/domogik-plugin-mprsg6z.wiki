@@ -1,7 +1,7 @@
 |Device|Description|
 |------+-----------|
-|physical zone|Physical zone of an amp|
-|virtual zone|Group of several zone (can be on different amp) on the same rs232 line|
+|p_zone|Physical zone of one amp|
+|v_zone|Group of several zones (can be on different amp) on the same rs232 line|
 
 
 
