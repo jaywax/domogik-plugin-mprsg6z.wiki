@@ -1,7 +1,7 @@
 * Devices
 |Device|Description|
 |------+-----------|
-|p_zone|Physical zone of one amp|
+|v_amp|Virtual Amp connected to a rs232 bus communication|
 |v_zone|Group of several zones (can be on different amp) on the same rs232 line|
 
 
