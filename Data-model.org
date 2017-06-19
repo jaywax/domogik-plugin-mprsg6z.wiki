@@ -1,8 +1,6 @@
-* Devices
-|Device|Description|
-|------+-----------|
-|v_amp|Virtual Amp connected to a rs232 bus communication|
-|v_zone|Group of several zones (can be on different amp) on the same rs232 line|
+* Object
+Python class "Mprsg6zVamp" :
+/Virtual Amp to connect to with rs232 protocol/
 
 
 
