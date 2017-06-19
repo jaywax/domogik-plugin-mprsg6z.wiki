@@ -1,7 +1,0 @@
-* Object
-Python class "Mprsg6zVamp" :
-/Virtual Amp to connect to with rs232 protocol/
-
-
-
- 
