@@ -1,5 +1,5 @@
 /translate to english/
-*** v_zone ***
+*** v_zone
 La première zone est la référence dans l'envoi des sensors. 
 
 Paramètres d'une vzone :
