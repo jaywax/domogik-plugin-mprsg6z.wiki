@@ -1,0 +1,21 @@
+//translate to english//
+*** v_zone ***
+La première zone est la référence dans l'envoi des sensors. 
+
+Paramètres d'une vzone :
+* v_zone.name : Description de la zone
+* v_zone.childs : Les zones physiques "filles", la première étant considérée comme "master" sur les sensors.
+* v_zone.useable : TRUE/FALSE. Permet de voir si une zonne physique fille est déjà en cours d'utilisation.
+* v_zone.pa
+* v_zone.pr
+* v_zone.mu
+* v_zone.dt
+* v_zone.vo
+* v_zone.tr
+* v_zone.bs
+* v_zone.bl
+* v_zone.ch
+* v_zone.ls
+
+Une zone physique (p_zone) peut être liée à plusieures zones virtuelles (v_zone), mais ne peut être activée que dans une seule v_zone à la fois.
+Pour ce faire, une p_zone aura deux paramètres supplémentaires ("slaveof" afin de géler les zones virtuelles parentes lors que la p_zone est utilisée, et "slavenow" afin d'indiquer la zone virtuelle utilisant la zone physique sur le moment).
