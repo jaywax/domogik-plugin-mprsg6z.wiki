@@ -17,7 +17,7 @@ Le reste des paramètres sera browser depuis la première zone child de la v_zon
 
 Une p_zone peut être liée à plusieures v_zone, mais ne peut être activée que dans une seule v_zone à la fois.
 Pour ce faire, une p_zone possède deux paramètres dédiés :
-- slaveof : liste des v_zones parentes séparées par des virgules. Permettra de passer à false v_zone.useable.
+- lockedby : liste des v_zones parentes séparées par des virgules. Permettra de passer à false v_zone.useable.
 - slavenow : v_zone utilisant la p_zone en ce moment.
 
 *** Threading
