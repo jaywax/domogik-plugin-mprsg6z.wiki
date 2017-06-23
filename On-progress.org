@@ -10,16 +10,8 @@ Paramètres d'une vzone :
 - v_zone.name : Description de la v_zone (nom des sensors dans domogik)
 - v_zone.childs : La ou les p_zone(s) liée(s) à cette v_zone,(séparées par des virgules), la première étant considérée comme "référence" sur les sensors.
 - v_zone.useable : Flag TRUE/FALSE. Si l'une des p_zones est déjà en cours d'utilisation dans une autre v_zone, cela bloque le lancement de cette v_zone.
-- v_zone.pa
-- v_zone.pr
-- v_zone.mu
-- v_zone.dt
-- v_zone.vo
-- v_zone.tr
-- v_zone.bs
-- v_zone.bl
-- v_zone.ch
-- v_zone.ls
+
+Le reste des paramètres sera browser depuis la première zone child de la v_zone et n'ont donc pas besoin d'être stockés, car déjà présents dans p_zone.p_params
 
 *** p_zone
 
