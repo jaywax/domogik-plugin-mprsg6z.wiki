@@ -21,4 +21,8 @@ Pour ce faire, une p_zone possède deux paramètres dédiés :
 - lockedby : v_zone utilisant la p_zone en ce moment.
 
 *** Threading
-Toutes les p_zones seront pollées dans des threads à part à intervalles régulier, sauf lorsqu'une command est envoyée.
+1)p_zones pollées à intervalles réguliers (1 à 5sec) ?
+--> trigger lorsqu'une command est envoyée, p_zones pollées
+--> mise à jour des v_zones.v_params['useable']
+
+*** Variable de classe pour stocker les vzones crées (pratique lors du trigger)
