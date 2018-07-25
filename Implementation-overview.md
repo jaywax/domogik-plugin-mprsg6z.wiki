@@ -1,4 +1,4 @@
-In my personal case, the MPR-6ZHMAUT (1 unit for the moment) is used with a USB Sound Card Terratec Aureon 7.1, alsa and 4 mpd unit to act as 4 different input channels (channel 01 to 04 on the amp) 
+In my personal case, the MPR-6ZHMAUT (1 unit for the moment) is used with a USB Sound Card Terratec Aureon 7.1, alsa and 4 mopidy's server unit to act as 4 different input channels (channel 01 to 04 on the amp), and 4 different spotify stream. 
 
 ![Overview](http://jaywax.free.fr/wp-content/uploads/domogik-plugin-6zhmaut1.png)
 
@@ -48,58 +48,58 @@ pcm.stereo4 {
 }
 }
 ````````
-# Mpd
-Each mpd server will bind to a different alsa output (eg stereo1 to stereo4) and listen on a different tcp port (for remote control) :
-**/etc/mpd.conf**
+# Mopidy
+Each mopidy server will bind to a different alsa output (eg stereo1 to stereo4) and listen on a different tcp port (for remote control) :
+**/etc/mopidy.conf**
 ````````
-# Mpdmusic_directory         "/mnt/zique"
-playlist_directory      "/var/lib/mpd/playlists/jay"
-db_file                 "/var/lib/mpd/tag_cache"
-log_file                "/var/log/mpd/mpd.log"
-pid_file                "/run/mpd/pid"
-state_file              "/var/lib/mpd/state"
-sticker_file            "/var/lib/mpd/sticker.sql"
-user                    "mpd"
-bind_to_address         "10.10.8.6"
-port                    "6601"
-input {
-                plugin "curl"
-}
-audio_output {  
-                type            "alsa"
-                name            "stereo1"       # the important part
-                device          "stereo1"       # the important part
-}
-filesystem_charset              "UTF-8"
-id3v1_encoding                  "UTF-8"
-volume_normalization            "yes"
-````````
-Another mpd server for a different output
-**/etc/mpd2.conf**
-````````
-music_directory         "/mnt/zique"
-playlist_directory      "/var/lib/mpd/playlists/sof"
-database {
-    plugin "proxy"
-    host "10.10.8.6"
-    port "6601"
-}
-log_file                        "/var/log/mpd/mpd2.log"
-pid_file                        "/run/mpd/pid2"
-state_file                      "/var/lib/mpd2/state"
-sticker_file                   "/var/lib/mpd2/sticker.sql"
-user                            "mpd"
-bind_to_address         "10.10.8.6"
-port                            "6602"
-input {
-                plugin "curl"
-}
-audio_output {
-                type            "alsa"
-                name            "stereo2"
-                device          "stereo2"       # optional
-}
-filesystem_charset              "UTF-8"
-id3v1_encoding                  "UTF-8"
-volume_normalization            "yes"
+[core]
+cache_dir = /var/cache/mopidy
+config_dir = /etc/mopidy
+data_dir = /var/lib/mopidy
+
+[logging]
+config_file = /etc/mopidy/logging.conf
+debug_file = /var/log/mopidy/mopidy-debug.log
+
+[local]
+enabled = true
+media_dir = /mnt/zique
+library = json
+
+[m3u]
+playlists_dir = /var/lib/mopidy/playlists
+
+[http]
+enabled = true
+hostname = 10.10.17.2
+port = 6680
+static_dir =
+zeroconf = Mopidy HTTP server on $hostname
+
+[spotify]
+username = $your_username
+password = $your_password
+client_id = $the_client_id
+client_secret = $the_client_secret
+bitrate = 320
+
+[audio]
+output = alsasink device=**stereo1**
+
+[stream]
+enabled = true
+protocols =
+    http
+    https
+    mms
+    rtmp
+    rtm
+    rtsp
+timeout = 5000
+metadata_blacklist =
+
+[mopify]
+enabled = true
+debug = false
+
 ````````
