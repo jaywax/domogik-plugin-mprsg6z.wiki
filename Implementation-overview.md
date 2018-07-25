@@ -84,7 +84,7 @@ client_secret = $the_client_secret
 bitrate = 320
 
 [audio]
-output = alsasink device=**stereo1**
+output = alsasink device=stereo1
 
 [stream]
 enabled = true
